@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="MIT"
+clientSideOnly=true
+[[mods]]
+modId="magaraharita"
+version="1.0.0"
+displayName="Mağara Harita"
+description="Mini harita ve mağara haritası"
+[[dependencies.magaraharita]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="CLIENT"
+[[dependencies.magaraharita]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="CLIENT"
